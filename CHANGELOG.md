@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-13)
 
 <section class="commits">
 
@@ -12,6 +12,19 @@
 
 <details>
 
+-   [`cd234e7`](https://github.com/stdlib-js/stdlib/commit/cd234e7b998e3cfb833bcadb20a55eb8f953d516) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/cdf` [(#16921)](https://github.com/stdlib-js/stdlib/pull/16921) _(by Razeen Shaheed)_
+-   [`fec0e24`](https://github.com/stdlib-js/stdlib/commit/fec0e24dc09db64c6b85bdc6eba9dfc85a488785) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/logcdf` [(#16923)](https://github.com/stdlib-js/stdlib/pull/16923) _(by Razeen Shaheed)_
+-   [`0cfb864`](https://github.com/stdlib-js/stdlib/commit/0cfb864dd820e4cc3405d6ea81856148bd581f82) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/entropy` [(#16922)](https://github.com/stdlib-js/stdlib/pull/16922) _(by Razeen Shaheed)_
+-   [`263c046`](https://github.com/stdlib-js/stdlib/commit/263c046a786aee9c5dcaa6d8c1f4c9f5469ceb7a) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/logpdf` [(#16924)](https://github.com/stdlib-js/stdlib/pull/16924) _(by Razeen Shaheed)_
+-   [`25c15a0`](https://github.com/stdlib-js/stdlib/commit/25c15a0293e0864c3689801d5c482a4d5e4055ad) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/logpmf` [(#16925)](https://github.com/stdlib-js/stdlib/pull/16925) _(by Razeen Shaheed)_
+-   [`516495a`](https://github.com/stdlib-js/stdlib/commit/516495a62865431ea163a73ae399b369bed8ba98) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/mgf` [(#16926)](https://github.com/stdlib-js/stdlib/pull/16926) _(by Razeen Shaheed)_
+-   [`d309697`](https://github.com/stdlib-js/stdlib/commit/d30969731b15d1d6f56daacf495615cb7579188b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/pdf` [(#16927)](https://github.com/stdlib-js/stdlib/pull/16927) _(by Razeen Shaheed)_
+-   [`eb5086f`](https://github.com/stdlib-js/stdlib/commit/eb5086f85e283ca1a07425b963da6f311e5f9986) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/pmf` [(#16928)](https://github.com/stdlib-js/stdlib/pull/16928) _(by Razeen Shaheed)_
+-   [`e854f14`](https://github.com/stdlib-js/stdlib/commit/e854f142d0440864cdf79276cda5a3cc2d0054a6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/quantile` [(#16929)](https://github.com/stdlib-js/stdlib/pull/16929) _(by Razeen Shaheed)_
+-   [`9a3cb28`](https://github.com/stdlib-js/stdlib/commit/9a3cb28cf0a5a87c1b0e6de36eaa1efc7e5517f9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/stdev` [(#16930)](https://github.com/stdlib-js/stdlib/pull/16930) _(by Razeen Shaheed)_
+-   [`3520703`](https://github.com/stdlib-js/stdlib/commit/35207032b5496666ced1dd1f7d3a9510060e4336) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/variance` [(#16931)](https://github.com/stdlib-js/stdlib/pull/16931) _(by Razeen Shaheed)_
+-   [`aa353db`](https://github.com/stdlib-js/stdlib/commit/aa353db7e988b83fdfb5ba43b847a81253ba720f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/mode` [(#16887)](https://github.com/stdlib-js/stdlib/pull/16887) _(by Razeen Shaheed)_
+-   [`3ab6683`](https://github.com/stdlib-js/stdlib/commit/3ab6683d2c7c8d609f3ec85750c6a57968266898) - **refactor:** use `constants/float64/nan` in `stats/base/dists/degenerate/median` [(#16886)](https://github.com/stdlib-js/stdlib/pull/16886) _(by Razeen Shaheed)_
 -   [`fc38da1`](https://github.com/stdlib-js/stdlib/commit/fc38da1a46f93f15193f2e2072077027f4f2af24) - **docs:** fix example [(#14152)](https://github.com/stdlib-js/stdlib/pull/14152) _(by Philipp Burckhardt, Athan Reines)_
 -   [`4a0c3be`](https://github.com/stdlib-js/stdlib/commit/4a0c3be4719f713b69a8ff6b66cc3b0573bf4444) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`f25221d`](https://github.com/stdlib-js/stdlib/commit/f25221d5fcb5e84cb0ad4951db6f08f254c12d15) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -40,10 +53,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Vishal Gaikwad
 
 </section>
